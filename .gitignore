@@ -1,0 +1,35 @@
+# --- model weights / checkpoints (ใหญ่ ห้ามขึ้น git) ---
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# --- datasets / รูปภาพ / วิดีโอ ---
+Dataset/
+**/dataset_demo/
+*.jpg
+*.jpeg
+*.mp4
+
+# --- ผลการทดลอง / การเทรน ---
+runs/
+experiments/
+**/testing/
+**/uap_train/
+uap_train/
+*.xlsx
+*.log
+
+# --- python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.bak
+
+# --- env ---
+.venv/
+venv/
+venv_phantom/
+.idea/
+/python
